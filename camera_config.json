@@ -1,0 +1,46 @@
+{
+    "intrinsics": {
+        "focal_length_m": 0.007,
+        "sensor_half_width_m": 0.018,
+        "sensor_half_height_m": 0.012,
+        "image_width": 1920,
+        "image_height": 1280,
+        "dist_coeffs": [0.0, 0.0, 0.0, 0.0, 0.0]
+    },
+    "lateral_camera_y_offset": -1.021,
+    "cameras": {
+        "FV": {
+            "image_path": "_FV_000.png",
+            "position": [0.0, -7.1, 3.0],
+            "Image_vector": [0.0, -0.939693, -0.342020],
+            "u_length": [-1.0, 0.0, 0.0],
+            "u_breadth": [0.0, 0.342020, -0.939693],
+            "apply_lateral_offset": false
+        },
+        "ML": {
+            "image_path": "_ML_000.png",
+            "position": [3.0, -2.2, 4.0],
+            "Image_vector": [0.939693, 0.0, -0.342020],
+            "u_length": [0.0, -1.0, 0.0],
+            "u_breadth": [-0.342020, 0.0, -0.939693],
+            "apply_lateral_offset": true
+        },
+        "MR": {
+            "image_path": "_MR_000.png",
+            "position": [-3.0, -2.2, 4.0],
+            "Image_vector": [-0.939693, 0.0, -0.342020],
+            "u_length": [0.0, 1.0, 0.0],
+            "u_breadth": [0.342020, 0.0, -0.939693],
+            "apply_lateral_offset": true
+        },
+        "RV": {
+            "image_path": "_RV_000.png",
+            "position": [0.0, 6.8, 4.0],
+            "Image_vector": [0.0, 0.906308, -0.422618],
+            "u_length": [1.0, 0.0, 0.0],
+            "u_breadth": [0.0, -0.422618, -0.906308],
+            "apply_lateral_offset": false
+        }
+        
+    }
+}
